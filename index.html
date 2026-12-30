@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-GAMING | Premium Gaming</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Arial,sans-serif;
+  background:#07110c;
+  color:#fff;
+}
+header{
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#0b1b12;
+  border-bottom:1px solid #1d482d;
+}
+.logo{font-size:25px;font-weight:900;color:#35e477}
+.logo span{color:white}
+.menu{color:#a8cbb3;font-size:14px}
+.hero{
+  margin:20px;
+  padding:30px 20px;
+  border-radius:18px;
+  background:linear-gradient(135deg,#103c25,#087b3b,#092416);
+  border:1px solid #27c76b;
+}
+.hero small{color:#b5f6ca}
+.hero h1{font-size:32px;margin:15px 0}
+.hero p{color:#d0e9d8;line-height:1.6}
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  background:#38e477;
+  color:#06150b;
+  padding:13px 22px;
+  border-radius:9px;
+  font-weight:bold;
+  border:0;
+  cursor:pointer;
+}
+.section{padding:10px 20px 25px}
+.section h2{font-size:21px;margin-bottom:16px}
+.categories{
+  display:flex;gap:10px;overflow:auto;
+  padding-bottom:12px;
+}
+.category{
+  flex-shrink:0;
+  background:#11271a;
+  border:1px solid #245538;
+  padding:12px 18px;
+  border-radius:10px;
+  color:#b8edc8;
+}
+.games{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+.game{
+  background:#102117;
+  border:1px solid #244b32;
+  border-radius:14px;
+  overflow:hidden;
+}
+.game-art{
+  height:115px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:46px;
+  background:linear-gradient(135deg,#14552f,#071b10);
+}
+.game h3{padding:12px 10px 4px;font-size:15px}
+.game p{padding:0 10px;color:#9bb9a3;font-size:12px}
+.play{
+  margin:12px 10px;
+  width:calc(100% - 20px);
+  padding:10px;
+  border:0;
+  border-radius:7px;
+  background:#28c866;
+  color:#04150a;
+  font-weight:bold;
+}
+.notice{
+  margin:5px 20px 25px;
+  padding:15px;
+  border-radius:10px;
+  background:#10271a;
+  color:#b8d9c1;
+  font-size:13px;
+  line-height:1.6;
+}
+footer{
+  text-align:center;
+  padding:25px;
+  color:#769482;
+  border-top:1px solid #1d3928;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">X<span>-GAMING</span></div>
+  <div class="menu">HOME　 GAMES　 ABOUT</div>
+</header>
+
+<section class="hero">
+  <small>WELCOME TO X-GAMING</small>
+  <h1>ENTER THE<br>GAMING WORLD</h1>
+  <p>Discover exciting games and enjoy a premium gaming experience.</p>
+  <button class="btn" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">
+    EXPLORE GAMES →
+  </button>
+</section>
+
+<section class="section">
+  <h2>Game Categories</h2>
+  <div class="categories">
+    <div class="category">🎮 All Games</div>
+    <div class="category">⚽ Sports</div>
+    <div class="category">🧩 Puzzle</div>
+    <div class="category">🏎️ Racing</div>
+  </div>
+</section>
+
+<section class="section" id="games">
+  <h2>🔥 Popular Games</h2>
+  <div class="games">
+
+    <div class="game">
+      <div class="game-art">⚽</div>
+      <h3>Football Zone</h3>
+      <p>Sports Game</p>
+      <button class="play" onclick="demo('Football Zone')">PLAY NOW</button>
+    </div>
+
+    <div class="game">
+      <div class="game-art">🏎️</div>
+      <h3>Speed Racing</h3>
+      <p>Racing Game</p>
+      <button class="play" onclick="demo('Speed Racing')">PLAY NOW</button>
+    </div>
+
+    <div class="game">
+      <div class="game-art">🧩</div>
+      <h3>Brain Puzzle</h3>
+      <p>Puzzle Game</p>
+      <button class="play" onclick="demo('Brain Puzzle')">PLAY NOW</button>
+    </div>
+
+    <div class="game">
+      <div class="game-art">🚀</div>
+      <h3>Space Adventure</h3>
+      <p>Adventure Game</p>
+      <button class="play" onclick="demo('Space Adventure')">PLAY NOW</button>
+    </div>
+
+  </div>
+</section>
+
+<div class="notice">
+  <strong>Welcome to X-GAMING!</strong><br>
+  This is a free gaming demo website.
+  No real-money betting or payments are available.
+</div>
+
+<footer>
+  © 2026 X-GAMING. All Rights Reserved.
+  <p style="margin-top:8px">Premium Green Gaming Experience</p>
+</footer>
+
+<script>
+function demo(name){
+  alert(name + " - Demo game coming soon!");
+}
+</script>
+
+</body>
+</html>
